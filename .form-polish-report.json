@@ -1,0 +1,60 @@
+{
+  "entities": {
+    "Abteilungen": {
+      "placeholders_set": 3,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da es sich um reine Stammdaten mit zwei unabhängigen Beitragsfeldern ohne Mengen- oder Datumsbezug handelt."
+    },
+    "Mitglieder": {
+      "placeholders_set": 13,
+      "defaults_keys": [
+        "eintrittsdatum",
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da Beitragsklasse eine Fallunterscheidung zwischen den Jahresbeiträgen der Abteilung erfordern würde und keine Datumspaar-Dauer sinnvoll ist."
+    },
+    "Beiträge": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "jahr",
+        "faellig_am",
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da es keine Datumspaare mit Dauer oder Preis-mal-Menge-Kette gibt und der Betrag direkt erfasst wird."
+    },
+    "Veranstaltungen": {
+      "placeholders_set": 8,
+      "defaults_keys": [
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da kein Datumspaar und der applookup nur Jahresbeiträge liefert, die nicht zum Kostenbeitrag passen."
+    },
+    "Anmeldungen": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "angemeldet_am",
+        "anzahl_personen",
+        "status"
+      ],
+      "computed_keys": [
+        "_anmeldung_kosten"
+      ],
+      "reason": "Der Gesamtkostenbeitrag der Anmeldung ergibt sich aus Anzahl Personen mal Kostenbeitrag der Veranstaltung, als virtuelle Summe, da kein Betragsfeld existiert."
+    },
+    "Helferschichten": {
+      "placeholders_set": 7,
+      "defaults_keys": [
+        "beginn",
+        "benoetigte_helfer"
+      ],
+      "computed_keys": [
+        "_schicht_dauer_stunden"
+      ],
+      "reason": "Beginn und Ende bilden ein Paar, daher eine Dauer in Stunden als virtuelles Feld; es gibt kein Preisfeld für eine Summe."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "pages": {
+    "en": {
+      " (insgesamt {0} überfällig)": " ({0} overdue in total)",
+      " · {0} auf Warteliste": " · {0} on waitlist",
+      "Abteilung": "Department",
+      "Alle kommenden Schichten sind besetzt.": "All upcoming shifts are staffed.",
+      "Alles im grünen Bereich — keine überfälligen Beiträge, keine offenen Schichten.": "All clear — no overdue dues, no open shifts.",
+      "Als Nächstes: {0} am {1}.": "Next up: {0} on {1}.",
+      "Anmelden": "Register",
+      "Auf der Warteliste": "On waitlist",
+      "Beiträge mahnen": "Send dues reminders",
+      "Fehlende Helfer": "Missing volunteers",
+      "Für {0} fehlen noch Helfer.": "Volunteers still needed for {0}.",
+      "Gemahnt": "Reminded",
+      "Gemahnte Beiträge": "Reminded dues",
+      "Helfer eintragen": "Add volunteer",
+      "Helferschicht planen": "Schedule volunteer shift",
+      "Jahresbeiträge erzeugen": "Generate annual dues",
+      "Keine anstehenden Veranstaltungen.": "No upcoming events.",
+      "Keine offenen Beiträge — alles bezahlt.": "No open dues — all paid.",
+      "Kommende Veranstaltungen": "Upcoming events",
+      "Mahnen": "Send reminder",
+      "Mitglieder je Abteilung": "Members by department",
+      "Offene Beiträge": "Open dues",
+      "Offene Beiträge nach Fälligkeit": "Open dues by due date",
+      "Schichten mit fehlenden Helfern": "Shifts with missing volunteers",
+      "Unbekannt": "Unknown",
+      "Veranstaltung anlegen": "Create event",
+      "Veranstaltungen mit Warteliste": "Events with waitlist",
+      "Verbuchen": "Record",
+      "Zahlung verbuchen": "Record payment",
+      "Zu Veranstaltung anmelden": "Register for event",
+      "fällig": "due",
+      "{0} fehlen": "{0} missing",
+      "{0} haben überfällige Beiträge.": "{0} have overdue dues.",
+      "— Beitrag war fällig am {0}": "— Dues were due on {0}"
+    }
+  },
+  "v": 1
+}
