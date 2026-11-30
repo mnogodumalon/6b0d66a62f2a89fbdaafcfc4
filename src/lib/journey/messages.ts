@@ -39,6 +39,12 @@ export type MessageFieldKey<E extends EntityKey> = E extends keyof MessageFields
 
 export const REQUIRED_MESSAGES: { [E in EntityKey]?: Partial<Record<MessageFieldKey<E>, string>> } = {
   // <custom:messages>
+  abteilungen: { name: "Bitte die Abteilung wählen.", jahresbeitrag_erwachsene: "Bitte den Jahresbeitrag für Erwachsene eingeben.", jahresbeitrag_kinder: "Bitte den Jahresbeitrag für Kinder eingeben." },
+  mitglieder: { mitgliedsnummer: "Bitte die Mitgliedsnummer eingeben.", vorname: "Bitte den Vornamen eingeben.", nachname: "Bitte den Nachnamen eingeben.", status: "Bitte den Mitgliedsstatus wählen.", beitragsklasse: "Bitte die Beitragsklasse wählen.", abteilung: "Bitte eine Abteilung auswählen." },
+  beitraege: { jahr: "Bitte das Beitragsjahr eingeben.", betrag: "Bitte den Betrag eingeben.", faellig_am: "Bitte das Fälligkeitsdatum wählen.", status: "Bitte den Status wählen.", mitglied: "Bitte ein Mitglied auswählen." },
+  veranstaltungen: { titel: "Bitte einen Titel eingeben.", datum_uhrzeit: "Bitte Datum und Uhrzeit wählen.", status: "Bitte den Status wählen." },
+  anmeldungen: { angemeldet_am: "Bitte das Anmeldedatum wählen.", anzahl_personen: "Bitte die Anzahl der Personen eingeben.", status: "Bitte den Status wählen.", veranstaltung: "Bitte eine Veranstaltung auswählen.", mitglied: "Bitte ein Mitglied auswählen." },
+  helferschichten: { bezeichnung: "Bitte eine Bezeichnung eingeben.", beginn: "Bitte den Beginn wählen.", ende: "Bitte das Ende wählen.", benoetigte_helfer: "Bitte die Zahl der benötigten Helfer eingeben.", veranstaltung: "Bitte eine Veranstaltung auswählen." },
   // </custom:messages>
 };
 
